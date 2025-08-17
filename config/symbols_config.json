@@ -1,0 +1,77 @@
+{
+  "active_symbols": {
+    "BTCUSDT": true,
+    "ETHUSDT": true,
+    "ADAUSDT": true,
+    "DOTUSDT": true,
+    "LINKUSDT": true
+  },
+  "symbol_stats": {
+    "BTCUSDT": {
+      "total_signals": 0,
+      "buy_signals": 0,
+      "sell_signals": 0,
+      "successful_trades": 0,
+      "failed_trades": 0,
+      "total_pnl": 0.0,
+      "last_signal": null,
+      "last_price": 0.0,
+      "volume_24h": 0.0,
+      "price_change_24h": 0.0,
+      "active": true
+    },
+    "ETHUSDT": {
+      "total_signals": 0,
+      "buy_signals": 0,
+      "sell_signals": 0,
+      "successful_trades": 0,
+      "failed_trades": 0,
+      "total_pnl": 0.0,
+      "last_signal": null,
+      "last_price": 0.0,
+      "volume_24h": 0.0,
+      "price_change_24h": 0.0,
+      "active": true
+    },
+    "ADAUSDT": {
+      "total_signals": 0,
+      "buy_signals": 0,
+      "sell_signals": 0,
+      "successful_trades": 0,
+      "failed_trades": 0,
+      "total_pnl": 0.0,
+      "last_signal": null,
+      "last_price": 0.0,
+      "volume_24h": 0.0,
+      "price_change_24h": 0.0,
+      "active": true
+    },
+    "DOTUSDT": {
+      "total_signals": 0,
+      "buy_signals": 0,
+      "sell_signals": 0,
+      "successful_trades": 0,
+      "failed_trades": 0,
+      "total_pnl": 0.0,
+      "last_signal": null,
+      "last_price": 0.0,
+      "volume_24h": 0.0,
+      "price_change_24h": 0.0,
+      "active": true
+    },
+    "LINKUSDT": {
+      "total_signals": 0,
+      "buy_signals": 0,
+      "sell_signals": 0,
+      "successful_trades": 0,
+      "failed_trades": 0,
+      "total_pnl": 0.0,
+      "last_signal": null,
+      "last_price": 0.0,
+      "volume_24h": 0.0,
+      "price_change_24h": 0.0,
+      "active": true
+    }
+  },
+  "last_update": "2025-08-17T01:33:32.058407"
+}

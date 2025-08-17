@@ -1,0 +1,13 @@
+python-binance
+pandas
+numpy
+scikit-learn
+matplotlib
+ta
+python-dotenv
+requests
+websocket-client
+tensorflow
+streamlit
+plotly
+yfinance
